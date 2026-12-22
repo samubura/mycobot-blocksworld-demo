@@ -1,0 +1,150 @@
+{
+ "frame": "robot axis at x=y=0, table at z=0; +y toward the table edge, +x = your left at the table edge. Rotated/offset relative to get_coords: teach 2 pockets by hand to find the transform.",
+ "grasp_note": "grasp_z = cube bottom + 22 mm keeps the fingertips ~3 mm above the plate; tower level k adds 30*k. Station: hold the cube (any rotation) centred over the sensor, bottom 1.5 mm above the block; teach it by hand.",
+ "max_tower_height_cubes": 4,
+ "positions": [
+  {
+   "label": "1",
+   "kind": "bank",
+   "r_mm": 167.0,
+   "theta_deg": 20.3,
+   "x_mm": 57.9,
+   "y_mm": -156.7,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": 20.3
+  },
+  {
+   "label": "4",
+   "kind": "bank",
+   "r_mm": 167.0,
+   "theta_deg": 40.5,
+   "x_mm": 108.5,
+   "y_mm": -127.0,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": 40.5
+  },
+  {
+   "label": "6",
+   "kind": "bank",
+   "r_mm": 167.0,
+   "theta_deg": 60.8,
+   "x_mm": 145.7,
+   "y_mm": -81.6,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": 60.8
+  },
+  {
+   "label": "8",
+   "kind": "bank",
+   "r_mm": 167.0,
+   "theta_deg": 81.0,
+   "x_mm": 164.9,
+   "y_mm": -26.1,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": 81.0
+  },
+  {
+   "label": "2",
+   "kind": "bank",
+   "r_mm": 225.0,
+   "theta_deg": 23.9,
+   "x_mm": 91.2,
+   "y_mm": -205.7,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": 23.9
+  },
+  {
+   "label": "3",
+   "kind": "bank",
+   "r_mm": 225.0,
+   "theta_deg": 38.9,
+   "x_mm": 141.4,
+   "y_mm": -175.0,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": 38.9
+  },
+  {
+   "label": "5",
+   "kind": "bank",
+   "r_mm": 225.0,
+   "theta_deg": 53.9,
+   "x_mm": 181.9,
+   "y_mm": -132.4,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": 53.9
+  },
+  {
+   "label": "7",
+   "kind": "bank",
+   "r_mm": 225.0,
+   "theta_deg": 69.0,
+   "x_mm": 210.0,
+   "y_mm": -80.7,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": 69.0
+  },
+  {
+   "label": "9",
+   "kind": "bank",
+   "r_mm": 225.0,
+   "theta_deg": 84.0,
+   "x_mm": 223.8,
+   "y_mm": -23.5,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": 84.0
+  },
+  {
+   "label": "T3",
+   "kind": "tower",
+   "r_mm": 180.0,
+   "theta_deg": -82.0,
+   "x_mm": -178.2,
+   "y_mm": -25.1,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": -82.0
+  },
+  {
+   "label": "T2",
+   "kind": "tower",
+   "r_mm": 180.0,
+   "theta_deg": -59.0,
+   "x_mm": -154.3,
+   "y_mm": -92.7,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": -59.0
+  },
+  {
+   "label": "T1",
+   "kind": "tower",
+   "r_mm": 180.0,
+   "theta_deg": -36.0,
+   "x_mm": -105.8,
+   "y_mm": -145.6,
+   "cube_bottom_z_mm": 3.5,
+   "grasp_z_mm": 25.5,
+   "gripper_closing_direction_deg": -36.0
+  },
+  {
+   "label": "S",
+   "kind": "station",
+   "r_mm": 165.0,
+   "theta_deg": -10.0,
+   "x_mm": -28.7,
+   "y_mm": -162.5,
+   "cube_bottom_z_mm": 21.5,
+   "grasp_z_mm": 43.5,
+   "gripper_closing_direction_deg": -10.0
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+# firmware
+firmware/.pio/
+firmware/include/secrets.h
+# kotlin / gradle
+.gradle/
+build/
+*.class
+# python
+__pycache__/
+*.pyc
+# editors
+.idea/
+.vscode/
+*.iml
+.DS_Store
+# source archive
+blocksworld-demo.zip
